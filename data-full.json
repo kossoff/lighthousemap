@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-28T00:36:19Z",
+    "timestamp_osm_base": "2026-11-29T00:41:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -229095,6 +229095,7 @@
     "man_made": "lighthouse",
     "name": "Menara Suar Pelabuhan Benoa",
     "name:en": "Benoa Port lighthouse",
+    "ref:dsi": "4090",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "31",
@@ -229104,7 +229105,7 @@
     "seamark:light:reference": "Q 1291",
     "seamark:name": "Benoa Harbor",
     "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2026-09-01"
+    "source": "US NGA Pub. 112. 2026-09-01;KP 3 tahun 2017"
   }
 },
 {
@@ -229606,7 +229607,7 @@
     "description": "White beacon",
     "man_made": "beacon",
     "name": "Rambu Suar Tanjung Katerbileh",
-    "name:en": "Tanjung Katerbileh Beacon",
+    "name:en": "Tanjung Katerbileh beacon",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "132",
@@ -229625,9 +229626,9 @@
   "lat": -8.1502177,
   "lon": 123.0224267,
   "tags": {
+    "description": "White metal framework tower",
+    "height": "15",
     "man_made": "beacon",
-    "name": "Rambu Suar Pulau Karang Sarbete",
-    "name:en": "Karang Sarbete Beacon",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "40",
@@ -549492,10 +549493,11 @@
   "lat": -8.3423642,
   "lon": 122.9888286,
   "tags": {
-    "description": "White octogonal tower",
+    "description": "White metal framework",
+    "height": "11",
     "man_made": "beacon",
     "name": "Rambu Suar Pelabuhan Larantuka",
-    "name:en": "Larantuka Port Beacon",
+    "name:en": "Larantuka Port beacon",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "24",
@@ -549515,9 +549517,10 @@
   "lon": 123.0197589,
   "tags": {
     "description": "White metal framework structure",
+    "height": "30",
     "man_made": "beacon",
     "name": "Rambu Suar Tanjung Sarbete",
-    "name:en": "Tanjung Sarbete Beacon",
+    "name:en": "Tanjung Sarbete beacon",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "34",
@@ -549537,6 +549540,7 @@
   "lon": 122.2242895,
   "tags": {
     "description": "White metal framework structure",
+    "height": "40",
     "man_made": "lighthouse",
     "name": "Menara Suar Maumere",
     "name:en": "Maumere Lighthouse",
@@ -549561,7 +549565,7 @@
     "description": "White beacon",
     "man_made": "beacon",
     "name": "Rambu Suar Pelabuhan Marapokot",
-    "name:en": "Marapokot Port Beacon",
+    "name:en": "Marapokot Port beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "12",
@@ -550497,7 +550501,8 @@
   "tags": {
     "description": "Green post",
     "man_made": "beacon",
-    "name": "RS. Hijau No.7 Alur Benoa",
+    "name": "No.7",
+    "ref:dsi": "4085",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
     "seamark:beacon_lateral:shape": "tower",
@@ -550512,7 +550517,7 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "Bing"
+    "source": "US NGA Pub. 112. 2026-09-01;Bing;KP 3 tahun 2017"
   }
 },
 {
@@ -550522,10 +550527,11 @@
   "lon": 115.2292823,
   "tags": {
     "description": "Green post",
-    "man_made": "beacon",
-    "name": "RS. Hijau No.5 Alur Benoa",
+    "name": "No.5",
+    "ref:dsi": "4083.1",
     "seamark:buoy_lateral:category": "starboard",
     "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:system": "iala-a",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
     "seamark:light:1:height": "6",
@@ -550537,7 +550543,7 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "buoy_lateral",
-    "source": "Bing"
+    "source": "US NGA Pub. 112. 2026-09-01;Bing;KP 3 tahun 2017"
   }
 },
 {
@@ -550548,7 +550554,8 @@
   "tags": {
     "description": "Green post",
     "man_made": "beacon",
-    "name": "RS. Hijau No.9 Alur Benoa",
+    "name": "No.9",
+    "ref:dsi": "4087",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
     "seamark:beacon_lateral:shape": "tower",
@@ -550563,7 +550570,7 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "Bing"
+    "source": "US NGA Pub. 112. 2026-09-01;Bing;KP 3 tahun 2017"
   }
 },
 {
@@ -552667,6 +552674,89 @@
     "seamark:name": "Maroli",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14425560401,
+  "lat": -8.2836095,
+  "lon": 120.4502705,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:height": "16",
+    "seamark:light:1:period": "3.0",
+    "seamark:light:1:range": "10",
+    "seamark:light:1:sequence": "0.5+(2.5)",
+    "seamark:light:reference": "Q 1330.2",
+    "seamark:name": "Oil Depot",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14425560417,
+  "lat": -8.2859092,
+  "lon": 120.4530118,
+  "tags": {
+    "description": "White framework tower",
+    "height": "11",
+    "man_made": "beacon",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:height": "11",
+    "seamark:light:1:period": "3.0",
+    "seamark:light:1:range": "11",
+    "seamark:light:1:sequence": "0.5+(2.5)",
+    "seamark:light:reference": "Q 1330",
+    "seamark:name": "Reo",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14425560441,
+  "lat": -8.8248227,
+  "lon": 120.6112845,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:height": "12",
+    "seamark:light:1:period": "1.5",
+    "seamark:light:1:range": "11",
+    "seamark:light:1:sequence": "0.5+(1.0)",
+    "seamark:light:reference": "Q 1330.4",
+    "seamark:name": "Mborong",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14425560447,
+  "lat": -8.8539785,
+  "lon": 121.6621786,
+  "tags": {
+    "description": "White beacon",
+    "height": "8",
+    "man_made": "beacon",
+    "seamark:light:1:character": "Q",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:group": "4",
+    "seamark:light:1:height": "11",
+    "seamark:light:1:period": "8.0",
+    "seamark:light:1:range": "8",
+    "seamark:light:reference": "Q 1338",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(4.5)",
+    "seamark:name": "Appi",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
