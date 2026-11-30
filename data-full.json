@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-29T00:41:21Z",
+    "timestamp_osm_base": "2026-11-30T00:43:00Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3110,7 +3110,8 @@
     "seamark:light:9:sector_start": "130.8",
     "seamark:light:9:sequence": "(5)+1+(1)+1",
     "seamark:name": "Alnes",
-    "seamark:type": "landmark"
+    "seamark:type": "landmark",
+    "wikidata": "Q773792"
   }
 },
 {
@@ -35038,7 +35039,8 @@
     "seamark:light:9:sector_start": "64.2",
     "seamark:light:9:sequence": "(5)+1+(1)+1+(1)+1",
     "seamark:name": "Erkna",
-    "seamark:type": "landmark"
+    "seamark:type": "landmark",
+    "wikidata": "Q908192"
   }
 },
 {
@@ -36546,7 +36548,8 @@
     "seamark:light:1:sector_start": "124.9",
     "seamark:light:1:sequence": "3+(3)",
     "seamark:name": "Vardø",
-    "seamark:type": "landmark"
+    "seamark:type": "landmark",
+    "wikidata": "Q7915576"
   }
 },
 {
@@ -37272,7 +37275,8 @@
     "seamark:radar_transponder:group": "B",
     "seamark:radar_transponder:height": "35",
     "seamark:type": "light_major",
-    "seamark:vertical_length": "9"
+    "seamark:vertical_length": "9",
+    "wikidata": "Q879885"
   }
 },
 {
@@ -38287,7 +38291,8 @@
     "seamark:light:1:sector_start": "0.0",
     "seamark:light:1:sequence": "(3)+2+(1)+2",
     "seamark:name": "Kjølneset",
-    "seamark:type": "landmark"
+    "seamark:type": "landmark",
+    "wikidata": "Q6419517"
   }
 },
 {
@@ -566447,8 +566452,11 @@
     4072704253
   ],
   "tags": {
+    "addr:city": "Newport",
+    "addr:housenumber": "860",
+    "addr:postcode": "97365",
     "addr:state": "OR",
-    "addr:street": "Lighthouse Trail",
+    "addr:street": "Northwest Lighthouse Drive",
     "building": "yes",
     "height": "28",
     "man_made": "lighthouse",
