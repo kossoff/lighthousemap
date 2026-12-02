@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-01T00:53:35Z",
+    "timestamp_osm_base": "2026-12-02T00:48:19Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -154850,8 +154850,8 @@
 {
   "type": "node",
   "id": 1211582203,
-  "lat": 59.0075933,
-  "lon": 9.7745133,
+  "lat": 59.0076000,
+  "lon": 9.7745167,
   "tags": {
     "man_made": "beacon",
     "name": "Kjørtingen, SV",
@@ -154859,15 +154859,12 @@
     "seamark:landmark:category": "column",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:vertical_length": "16.5",
-    "seamark:light:1:character": "Oc",
+    "seamark:light:1:character": "Iso",
     "seamark:light:1:colour": "red",
     "seamark:light:1:height": "7.6",
-    "seamark:light:1:period": "4",
+    "seamark:light:1:period": "2",
     "seamark:light:1:range": "4.6",
     "seamark:light:1:sequence": "(1)+1",
-    "seamark:light:2:category": "floodlight",
-    "seamark:light:2:character": "F",
-    "seamark:light:2:colour": "yellow",
     "seamark:name": "Kjørtingen, SV",
     "seamark:type": "landmark"
   }
@@ -187228,8 +187225,8 @@
 {
   "type": "node",
   "id": 1211587365,
-  "lat": 60.8187583,
-  "lon": 4.7543094,
+  "lat": 60.8200833,
+  "lon": 4.7468333,
   "tags": {
     "name": "Vetegjøgraskjæret",
     "ref:kystverket": "207800",
@@ -229218,8 +229215,8 @@
     "man_made": "lighthouse",
     "name": "Menara Suar Ampenan",
     "name:en": "Ampenan lighthouse",
-    "seamark:light:!:colour": "white",
     "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
     "seamark:light:1:group": "3",
     "seamark:light:1:height": "30",
     "seamark:light:1:period": "45.0",
@@ -360570,8 +360567,8 @@
     "seamark:light:1:height": "11",
     "seamark:light:1:period": "4.0",
     "seamark:light:1:range": "6",
+    "seamark:light:1:reference": "Q 1294.8",
     "seamark:light:1:sequence": "0.5+(3.5)",
-    "seamark:light:r:eference": "Q 1294.8",
     "seamark:name": "Pulau Aer",
     "seamark:topmark:colour": "yellow",
     "seamark:topmark:shape": "x-shape",
@@ -362222,8 +362219,8 @@
     "seamark:light:1:height": "11",
     "seamark:light:1:period": "3.0",
     "seamark:light:1:range": "6",
+    "seamark:light:1:reference": "Q 1294.9",
     "seamark:light:1:sequence": "0.5+(2.5)",
-    "seamark:light:r:eference": "Q 1294.9",
     "seamark:name": "Pulau Meno",
     "seamark:topmark:colour": "yellow",
     "seamark:topmark:shape": "x-shape",
@@ -552765,6 +552762,57 @@
   }
 },
 {
+  "type": "node",
+  "id": 14437324842,
+  "lat": 20.8112957,
+  "lon": 72.8298114,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "34",
+    "seamark:light:period": "20",
+    "seamark:light:range": "17",
+    "seamark:light:reference": "F 0479",
+    "seamark:light:sequence": "0.5+(3.0),0.5+(16.0)",
+    "seamark:name": "Kanai Creek",
+    "seamark:radio_station:category": "ais",
+    "seamark:radio_station:mmsi": "004192223",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14437558816,
+  "lat": 20.9348391,
+  "lon": 72.7612162,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "36",
+    "seamark:light:period": "7",
+    "seamark:light:range": "17",
+    "seamark:light:reference": "F 0478",
+    "seamark:light:sequence": "0.5+(6.5)",
+    "seamark:name": "Warsi Borsi",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -563552,6 +563600,9 @@
     "name": "Bodie Island Lighthouse",
     "nrhp:criteria": "A;C",
     "nrhp:inscription_date": "2003-07-04",
+    "operator": "National Park Service",
+    "operator:short": "NPS",
+    "operator:wikidata": "Q308439",
     "protection_title": "Cape Hatteras National Seashore",
     "ref:nrhp": "03000607",
     "seamark:conspicuity": "conspicuous",
