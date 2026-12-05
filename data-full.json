@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-03T00:51:20Z",
+    "timestamp_osm_base": "2026-12-05T00:36:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1017,6 +1017,7 @@
   "lon": 18.4512432,
   "tags": {
     "man_made": "lighthouse",
+    "panoramax": "acbfeb4e-5a4b-480d-a495-b132279cef2a",
     "seamark:light:character": "LFl",
     "seamark:light:colour": "red",
     "seamark:light:height": "7",
@@ -331641,7 +331642,7 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "E 4875",
     "seamark:light:sequence": "0.5+(1)+0.5+(1)+0.5+(4.5)",
-    "seamark:name": "Lapseki Limani",
+    "seamark:name": "Lapseki Limanı",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 113. 2011-10-20."
   }
@@ -552813,6 +552814,34 @@
   }
 },
 {
+  "type": "node",
+  "id": 14448133365,
+  "lat": 21.0921191,
+  "lon": 72.6424995,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "39",
+    "seamark:light:period": "15",
+    "seamark:light:range": "24",
+    "seamark:light:reference": "F 0476",
+    "seamark:light:sequence": "0.4+(2.1),0.4+(2.1),0.4+(9.6)",
+    "seamark:name": "Hazira",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "K",
+    "seamark:radio_station:category": "ais",
+    "seamark:radio_station:mmsi": "004192222",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -587657,116 +587686,116 @@
 {
   "type": "node",
   "id": 1445676636,
-  "lat": 39.4498850,
-  "lon": -76.0083908
+  "lat": 39.4498802,
+  "lon": -76.0084001
 },
 {
   "type": "node",
   "id": 6957181344,
-  "lat": 39.4499162,
-  "lon": -76.0084184
+  "lat": 39.4499114,
+  "lon": -76.0084277
 },
 {
   "type": "node",
   "id": 6957181345,
-  "lat": 39.4499139,
-  "lon": -76.0084266
+  "lat": 39.4499091,
+  "lon": -76.0084359
 },
 {
   "type": "node",
   "id": 6957181346,
-  "lat": 39.4499096,
-  "lon": -76.0084334
+  "lat": 39.4499048,
+  "lon": -76.0084427
 },
 {
   "type": "node",
   "id": 6957181347,
-  "lat": 39.4498754,
-  "lon": -76.0084130
+  "lat": 39.4498706,
+  "lon": -76.0084223
 },
 {
   "type": "node",
   "id": 6957181348,
-  "lat": 39.4498766,
-  "lon": -76.0084044
+  "lat": 39.4498718,
+  "lon": -76.0084137
 },
 {
   "type": "node",
   "id": 6957181349,
-  "lat": 39.4498799,
-  "lon": -76.0083967
+  "lat": 39.4498751,
+  "lon": -76.0084060
 },
 {
   "type": "node",
   "id": 6957181350,
-  "lat": 39.4499039,
-  "lon": -76.0084381
+  "lat": 39.4498991,
+  "lon": -76.0084474
 },
 {
   "type": "node",
   "id": 6957181351,
-  "lat": 39.4498973,
-  "lon": -76.0084400
+  "lat": 39.4498925,
+  "lon": -76.0084493
 },
 {
   "type": "node",
   "id": 6957181352,
-  "lat": 39.4498905,
-  "lon": -76.0084392
+  "lat": 39.4498857,
+  "lon": -76.0084485
 },
 {
   "type": "node",
   "id": 6957181353,
-  "lat": 39.4498844,
-  "lon": -76.0084355
+  "lat": 39.4498796,
+  "lon": -76.0084448
 },
 {
   "type": "node",
   "id": 6957181354,
-  "lat": 39.4498795,
-  "lon": -76.0084294
+  "lat": 39.4498747,
+  "lon": -76.0084387
 },
 {
   "type": "node",
   "id": 6957181355,
-  "lat": 39.4498764,
-  "lon": -76.0084217
+  "lat": 39.4498716,
+  "lon": -76.0084310
 },
 {
   "type": "node",
   "id": 6957181356,
-  "lat": 39.4498913,
-  "lon": -76.0083875
+  "lat": 39.4498865,
+  "lon": -76.0083968
 },
 {
   "type": "node",
   "id": 6957181357,
-  "lat": 39.4498980,
-  "lon": -76.0083869
+  "lat": 39.4498932,
+  "lon": -76.0083962
 },
 {
   "type": "node",
   "id": 6957181358,
-  "lat": 39.4499046,
-  "lon": -76.0083892
+  "lat": 39.4498998,
+  "lon": -76.0083985
 },
 {
   "type": "node",
   "id": 6957181359,
-  "lat": 39.4499102,
-  "lon": -76.0083942
+  "lat": 39.4499054,
+  "lon": -76.0084035
 },
 {
   "type": "node",
   "id": 6957181360,
-  "lat": 39.4499143,
-  "lon": -76.0084012
+  "lat": 39.4499095,
+  "lon": -76.0084105
 },
 {
   "type": "node",
   "id": 6957181361,
-  "lat": 39.4499163,
-  "lon": -76.0084096
+  "lat": 39.4499115,
+  "lon": -76.0084189
 },
 {
   "type": "node",
