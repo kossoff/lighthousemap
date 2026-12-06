@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-05T00:36:49Z",
+    "timestamp_osm_base": "2026-12-06T00:39:20Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -34465,8 +34465,8 @@
 {
   "type": "node",
   "id": 1111670952,
-  "lat": 22.3361784,
-  "lon": 114.0223585,
+  "lat": 22.3361167,
+  "lon": 114.0223333,
   "tags": {
     "man_made": "lighthouse",
     "seamark:light:1:character": "Fl",
@@ -34478,7 +34478,7 @@
     "seamark:light:1:sector_end": "289.5",
     "seamark:light:1:sector_start": "334",
     "seamark:light:1:sequence": "0.5+(1),0.5+(4)",
-    "seamark:light:reference": "F 3528",
+    "seamark:light:reference": "P 3528",
     "seamark:name": "長索 Cheung Sok",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 112. 2009-11-12."
@@ -225715,7 +225715,7 @@
     "seamark:light:1:sector_end": "99",
     "seamark:light:1:sector_start": "224",
     "seamark:light:1:sequence": "1+(4)",
-    "seamark:light:reference": "F 3530.6",
+    "seamark:light:reference": "P 3530.6",
     "seamark:name": "燈籠洲 Tang Lung Chau",
     "seamark:type": "light_major",
     "source": "US NGA Pub. 112. 2009-11-12.",
@@ -225745,8 +225745,8 @@
 {
   "type": "node",
   "id": 1293079542,
-  "lat": 22.2020416,
-  "lon": 113.9873429,
+  "lat": 22.2020333,
+  "lon": 113.9873333,
   "tags": {
     "man_made": "lighthouse",
     "seamark:light:1:character": "Fl",
@@ -225758,7 +225758,7 @@
     "seamark:light:1:sector_end": "274",
     "seamark:light:1:sector_start": "48.5",
     "seamark:light:1:sequence": "0.5+(1.5),0.5+(1.5),0.5+(5.5)",
-    "seamark:light:reference": "F 3523.4",
+    "seamark:light:reference": "P 3523.4",
     "seamark:name": "石鼓洲 Shek Kwu Chau",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 112. 2009-11-12."
