@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-09T00:37:15Z",
+    "timestamp_osm_base": "2026-12-11T00:42:29Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -227698,14 +227698,87 @@
 },
 {
   "type": "node",
+  "id": 1293088228,
+  "lat": -5.9028018,
+  "lon": 106.9903134,
+  "tags": {
+    "description": "Red beacon",
+    "height": "14",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:height": "14",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "12",
+    "seamark:light:period": "8",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "Q 1078",
+    "seamark:light:sequence": "0.5+(1)+0.5+(6)",
+    "seamark:name": "Tanjung Krawang",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293088234,
+  "lat": -6.0640395,
+  "lon": 106.8216318,
+  "tags": {
+    "description": "White glass reinforced plastic(grp) fiberglass beacon",
+    "height": "10",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "12",
+    "seamark:light:period": "4",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1066",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Karang Pasir",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293088236,
+  "lat": -6.0741160,
+  "lon": 106.8320940,
+  "tags": {
+    "description": "Green beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "13",
+    "seamark:light:period": "2",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1066.4",
+    "seamark:light:sequence": "0.5+(1.5)",
+    "seamark:name": "Karang Lamteri",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
   "id": 1293088254,
   "lat": -6.1051210,
   "lon": 106.8054168,
   "tags": {
+    "description": "White masonry tower",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:construction": "masonry",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "15.8",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:height": "17",
@@ -227713,9 +227786,9 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "Q 1068.5",
     "seamark:light:sequence": "1+(2)",
-    "seamark:name": "Jakarta",
+    "seamark:name": "Jakarta, W. mole",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -227724,6 +227797,7 @@
   "lat": -6.1082317,
   "lon": 106.7857150,
   "tags": {
+    "description": "White beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "17",
@@ -227733,6 +227807,32 @@
     "seamark:light:sequence": "0.5+(2.5)",
     "seamark:name": "Muara Karang",
     "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293088281,
+  "lat": -6.1027859,
+  "lon": 106.7844567,
+  "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "10",
+    "seamark:light:period": "5",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "Q 1070.1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Muara Karang Inner West",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "beacon_lateral",
     "source": "US NGA Pub. 112. 2023-07-01"
   }
 },
@@ -227742,8 +227842,11 @@
   "lat": -6.1033230,
   "lon": 106.7851455,
   "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -227765,11 +227868,15 @@
   "lat": -6.0965102,
   "lon": 106.8821057,
   "tags": {
+    "description": "White metal framework tower",
+    "height": "39.6",
+    "man_made": "lighthouse",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support;radar",
+    "seamark:landmark:height": "39.6",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "46",
@@ -227777,13 +227884,13 @@
     "seamark:light:1:range": "18",
     "seamark:light:1:sector_end": "210",
     "seamark:light:1:sector_start": "90",
+    "seamark:light:1:sequence": "1+(9)",
     "seamark:light:reference": "Q 1073.5",
-    "seamark:light:sequence": "1+(9)",
     "seamark:name": "Tanjung Priok Inner Harbor",
     "seamark:radar_transponder:category": "racon",
     "seamark:radar_transponder:group": "W",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -227792,9 +227899,12 @@
   "lat": -6.0805407,
   "lon": 106.8834764,
   "tags": {
-    "man_made": "lighthouse",
+    "description": "PORT (IALA A) Red glass reinforced plastic(grp) fiberglass tower, red square daymark",
+    "height": "11.9",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:height": "11.9",
     "seamark:beacon_lateral:shape": "tower",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
@@ -227804,28 +227914,31 @@
     "seamark:light:range": "12",
     "seamark:light:reference": "Q 1076",
     "seamark:light:sequence": "0.5+(3.5)",
-    "seamark:name": "Tanjung Priok East Mole",
+    "seamark:name": "Tanjung Priok, E. mole, head",
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
   "type": "node",
   "id": 1293088384,
-  "lat": -6.0941734,
-  "lon": 106.8882650,
+  "lat": -6.0918763,
+  "lon": 106.8865284,
   "tags": {
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:height": "6",
     "seamark:light:period": "3",
     "seamark:light:range": "5",
-    "seamark:light:reference": "K 1076.4",
+    "seamark:light:reference": "Q 1076.4",
     "seamark:light:sequence": "1+(2)",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "seamark:type": "buoy_lateral",
+    "source": "US NGA Pub. 112. 2009-11-12;Esri"
   }
 },
 {
@@ -301871,8 +301984,8 @@
 {
   "type": "node",
   "id": 1556338720,
-  "lat": 58.1445167,
-  "lon": -5.2726000,
+  "lat": 58.1446792,
+  "lon": -5.2726406,
   "tags": {
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
@@ -509219,11 +509332,14 @@
   "lat": -5.8146320,
   "lon": 106.2772666,
   "tags": {
+    "description": "White metal framework tower",
+    "seamark:information": "Visible 273°-100°.",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "30",
     "seamark:light:1:character": "LFl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "32",
@@ -509235,7 +509351,7 @@
     "seamark:light:sequence": "2+(4)",
     "seamark:name": "Pulau Tunda",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -509601,6 +509717,8 @@
   "lat": -6.0317146,
   "lon": 106.5776600,
   "tags": {
+    "description": "White beacon",
+    "height": "10",
     "man_made": "beacon",
     "name": "Rambu Suar Pelabuhan Cituis",
     "name:en": "Cituis Port Beacon",
@@ -509612,8 +509730,8 @@
     "seamark:light:reference": "Q 1060.3",
     "seamark:light:sequence": "0.3+(2.7)",
     "seamark:name": "Cituis Port",
-    "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -509622,11 +509740,13 @@
   "lat": -5.9238986,
   "lon": 106.7266792,
   "tags": {
+    "description": "White metal beacon",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "15",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
@@ -509637,7 +509757,7 @@
     "seamark:light:sequence": "0.5+(1)+0.5+(6)",
     "seamark:name": "Gosong Dapur",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -509646,11 +509766,13 @@
   "lat": -5.6944644,
   "lon": 106.7131164,
   "tags": {
+    "description": "White metal framework tower",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "30",
     "seamark:light:character": "LFl",
     "seamark:light:colour": "white",
     "seamark:light:height": "32",
@@ -509660,7 +509782,7 @@
     "seamark:light:sequence": "2+(3)",
     "seamark:name": "Pulau Peniki",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -509911,8 +510033,11 @@
   "lat": -5.9873089,
   "lon": 106.7776190,
   "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:height": "10",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
@@ -509925,7 +510050,7 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -509934,8 +510059,10 @@
   "lat": -6.0362755,
   "lon": 106.7751073,
   "tags": {
+    "description": "ISOLATED DANGER (IALA A) Beacon, topmark",
     "seamark:beacon_isolated_danger:colour": "black;red;black",
     "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:shape": "pile",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
@@ -509948,7 +510075,7 @@
     "seamark:topmark:colour": "black",
     "seamark:topmark:shape": "2 spheres",
     "seamark:type": "beacon_isolated_danger",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510034,8 +510161,10 @@
   "lat": -6.0683335,
   "lon": 106.8563865,
   "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -510048,7 +510177,7 @@
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510068,7 +510197,7 @@
     "seamark:light:range": "6",
     "seamark:light:reference": "Q 1069.4",
     "seamark:light:sequence": "0.3+(1)+0.3+(4.4)",
-    "seamark:name": "Sundra Kelapa W. side",
+    "seamark:name": "Sundra Kelapa, W. side",
     "seamark:type": "beacon_lateral",
     "source": "US NGA Pub. 112. 2023-07-01"
   }
@@ -510079,6 +510208,7 @@
   "lat": -6.0916643,
   "lon": 106.8031742,
   "tags": {
+    "description": "PORT (IALA A) Red beacon, red topmark, red square daymark",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
     "seamark:beacon_lateral:system": "iala-a",
@@ -510090,9 +510220,11 @@
     "seamark:light:range": "6",
     "seamark:light:reference": "Q 1069",
     "seamark:light:sequence": "0.3+(1)+0.3+(4.4)",
-    "seamark:name": "Sundra Kelapa E. side",
+    "seamark:name": "Sundra Kelapa, E. side",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510101,8 +510233,11 @@
   "lat": -6.0987654,
   "lon": 106.7860351,
   "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
@@ -510115,7 +510250,7 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510124,8 +510259,11 @@
   "lat": -6.0989478,
   "lon": 106.7868489,
   "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -510138,7 +510276,7 @@
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510147,8 +510285,10 @@
   "lat": -6.1162286,
   "lon": 106.8286671,
   "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -510157,7 +510297,7 @@
     "seamark:light:range": "6",
     "seamark:light:reference": "Q 1072.85",
     "seamark:light:sequence": "1+(3)",
-    "seamark:name": "Marina Ancol",
+    "seamark:name": "Marina Ancol, W",
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
@@ -510170,6 +510310,7 @@
   "lat": -6.1154324,
   "lon": 106.8098082,
   "tags": {
+    "description": "PORT (IALA A) Red glass reinforced plastic(grp) fiberglass beacon, red square daymark",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
     "seamark:beacon_lateral:shape": "tower",
@@ -510185,7 +510326,7 @@
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510194,6 +510335,7 @@
   "lat": -6.1149114,
   "lon": 106.8091113,
   "tags": {
+    "description": "Green beacon",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
     "seamark:beacon_lateral:shape": "tower",
@@ -510207,7 +510349,7 @@
     "seamark:light:sequence": "0.5+(4.5)",
     "seamark:name": "Muara Karang Boat Entrance, N. side",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -510216,8 +510358,10 @@
   "lat": -6.1161917,
   "lon": 106.8275518,
   "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pile",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
@@ -510226,11 +510370,11 @@
     "seamark:light:range": "6",
     "seamark:light:reference": "Q 1072.86",
     "seamark:light:sequence": "1+(4)",
-    "seamark:name": "Marina Ancol",
+    "seamark:name": "Marina Ancol, E",
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -511827,23 +511971,27 @@
   "lat": -6.0803466,
   "lon": 106.8794997,
   "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
+    "height": "20.1",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:height": "20.1",
     "seamark:beacon_lateral:shape": "tower",
     "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
-    "seamark:light:height": "21",
+    "seamark:light:height": "22",
     "seamark:light:period": "5",
-    "seamark:light:range": "10",
+    "seamark:light:range": "12",
     "seamark:light:reference": "Q 1073.8",
     "seamark:light:sequence": "1+(4)",
-    "seamark:name": "Tanjung Priok West Mole",
+    "seamark:name": "Tanjung Priok, W. mole, head",
     "seamark:radar_reflector": "yes",
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -553311,6 +553459,385 @@
   }
 },
 {
+  "type": "node",
+  "id": 14469720636,
+  "lat": -6.0946157,
+  "lon": 106.8791304,
+  "tags": {
+    "description": "Red beacon",
+    "man_made": "beacon",
+    "ref:dsi": "1708",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "8",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "Q 1076.5",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Channel",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01;KP 4 Tahun 2017"
+  }
+},
+{
+  "type": "node",
+  "id": 14469720652,
+  "lat": -6.1059666,
+  "lon": 106.8623567,
+  "tags": {
+    "description": "STARBOARD (IALA A) Green beacon, green triangle, point up daymark",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "6",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "Q 1073.2",
+    "seamark:light:sequence": "1+(3)",
+    "seamark:name": "Entrance, W",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14469720653,
+  "lat": -6.1062820,
+  "lon": 106.8641259,
+  "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "6",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "Q 1073.21",
+    "seamark:light:sequence": "1+(3)",
+    "seamark:name": "Entrance, E",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14469720654,
+  "lat": -6.0723200,
+  "lon": 106.8130184,
+  "tags": {
+    "description": "SPECIAL (IALA A) Beacon, unknown topmark",
+    "seamark:beacon_special_purpose:category": "warning",
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pile",
+    "seamark:beacon_special_purpose:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "3",
+    "seamark:light:range": "11",
+    "seamark:light:reference": "Q 1072.9",
+    "seamark:light:sequence": "1+(2)",
+    "seamark:name": "Pipeline",
+    "seamark:type": "beacon_special_purpose",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14475838635,
+  "lat": -6.0317691,
+  "lon": 106.8498327,
+  "tags": {
+    "description": "Green beacon, unknown triangle, point up daymark",
+    "height": "10",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:height": "10",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "13",
+    "seamark:light:period": "5",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1064",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Pulau Nirwana",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14475838660,
+  "lat": -6.0072887,
+  "lon": 106.8328703,
+  "tags": {
+    "height": "6",
+    "man_made": "beacon",
+    "seamark:beacon_cardinal:category": "north",
+    "seamark:beacon_cardinal:colour": "black;yellow",
+    "seamark:beacon_cardinal:colour_pattern": "horizontal",
+    "seamark:beacon_cardinal:height": "6",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "2",
+    "seamark:light:period": "6",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1061.7",
+    "seamark:light:sequence": "1+(5)",
+    "seamark:name": "Pulau Talak",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones up",
+    "seamark:type": "beacon_cardinal",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14475996224,
+  "lat": -5.9364950,
+  "lon": 106.5883467,
+  "tags": {
+    "description": "PORT (IALA A) Red pipe beacon, red square daymark",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "stake",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "4",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "Q 1043.12",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Pulau Lancang Besar",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14475996226,
+  "lat": -5.8525500,
+  "lon": 106.6480719,
+  "tags": {
+    "description": "Green beacon",
+    "man_made": "beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "lattice",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:height": "10",
+    "seamark:light:period": "15",
+    "seamark:light:range": "11",
+    "seamark:light:reference": "Q 1060",
+    "seamark:light:sequence": "0.5+(2)+0.5+(2)+0.5+(9.5)",
+    "seamark:name": "Kepulauan Tidung, E",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14475996235,
+  "lat": -5.7913081,
+  "lon": 106.4713049,
+  "tags": {
+    "description": "ISOLATED DANGER (IALA A) Beacon, topmark",
+    "man_made": "beacon",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "6",
+    "seamark:light:period": "10",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1056",
+    "seamark:light:sequence": "0.5+(2.5)+0.5+(6.5)",
+    "seamark:name": "Pulau Tidang Besar",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "US NGA Pub. 112. 2026-09-01;Esri"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914668,
+  "lat": -5.6637270,
+  "lon": 106.5612080,
+  "tags": {
+    "description": "White pipe beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "7",
+    "seamark:light:period": "15",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "Q 1043.073",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(10.5)",
+    "seamark:name": "P. Kaliageh",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01;Esri"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914669,
+  "lat": -5.5948038,
+  "lon": 106.5662875,
+  "tags": {
+    "description": "White pipe beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "7",
+    "seamark:light:period": "10",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "Q 1043.068",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Putri",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01;Esri"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914670,
+  "lat": -5.7501067,
+  "lon": 106.9799624,
+  "tags": {
+    "description": "Red topmark, Pile beacon pivoted at base",
+    "note": "position from Pub. 112; no satellite imagery confirmation",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "9",
+    "seamark:light:period": "4",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "Q 1079",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Northward, 9.3 miles",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914671,
+  "lat": -5.2950588,
+  "lon": 106.9083119,
+  "tags": {
+    "description": "ISOLATED DANGER (IALA A) Beacon, topmark",
+    "man_made": "beacon",
+    "note": "position from Pub. 112; no satellite imagery confirmation",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:height": "10",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "15",
+    "seamark:light:period": "10",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "Q 1038",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(7.5)",
+    "seamark:name": "Beting Eka",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "B",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914672,
+  "lat": -5.2083814,
+  "lon": 106.7383038,
+  "tags": {
+    "description": "ISOLATED DANGER (IALA A) Framework tower, topmark",
+    "man_made": "beacon",
+    "note": "position from Pub. 112; no satellite imagery confirmation",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:height": "10",
+    "seamark:beacon_isolated_danger:shape": "lattice",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "13",
+    "seamark:light:period": "10",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1040",
+    "seamark:light:sequence": "0.5+(2.5)+0.5+(6.5)",
+    "seamark:name": "Beting Raja",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "B",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14478914674,
+  "lat": -5.0757908,
+  "lon": 106.2766667,
+  "tags": {
+    "description": "ISOLATED DANGER (IALA A) Beacon, topmark",
+    "man_made": "beacon",
+    "note": "position from Pub. 112; no satellite imagery confirmation",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:height": "10",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "12",
+    "seamark:light:period": "10",
+    "seamark:light:range": "13",
+    "seamark:light:reference": "Q 1045",
+    "seamark:light:sequence": "0.5+(2)+0.5+(7)",
+    "seamark:name": "Gosong Serdang",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -569128,21 +569655,41 @@
   "tags": {
     "building": "lighthouse",
     "building:colour": "#FFFFFF",
+    "description": "White metal tower",
+    "height": "51.8",
     "man_made": "lighthouse",
-    "seamark:information": "Obscured by islands 112°-116°.",
-    "seamark:light:character": "Fl",
-    "seamark:light:colour": "white",
-    "seamark:light:group": "4",
-    "seamark:light:height": "19",
-    "seamark:light:period": "20",
-    "seamark:light:range": "19",
-    "seamark:light:reference": "K 1062",
-    "seamark:light:sequence": "0.3+(3.2)+0.3+(3.2)+0.3+(3.2)+0.3+(9.2)",
+    "seamark:information": "Obscured 292°-296°.",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "framework;metal",
+    "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "51.8",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:group": "4",
+    "seamark:light:1:height": "52",
+    "seamark:light:1:period": "20",
+    "seamark:light:1:range": "19",
+    "seamark:light:1:sequence": "0.3+(3.2)+0.3+(3.2)+0.3+(3.2)+0.3+(9.2)",
+    "seamark:light:2:character": "Fl",
+    "seamark:light:2:colour": "white",
+    "seamark:light:2:group": "4",
+    "seamark:light:2:height": "52",
+    "seamark:light:2:period": "20",
+    "seamark:light:2:range": "19",
+    "seamark:light:2:sector_end": "296",
+    "seamark:light:2:sector_start": "292",
+    "seamark:light:2:sequence": "0.3+(3.2)+0.3+(3.2)+0.3+(3.2)+0.3+(9.2)",
+    "seamark:light:2:visibility": "obscured",
+    "seamark:light:reference": "Q 1062",
     "seamark:name": "Pulau Damar-besar",
     "seamark:radar_transponder:category": "racon",
     "seamark:radar_transponder:group": "D",
-    "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "seamark:radar_transponder:range": "20",
+    "seamark:radar_transponder:wavelength": "0.03-X;0.10-S",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
