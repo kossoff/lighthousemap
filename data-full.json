@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-12T00:42:54Z",
+    "timestamp_osm_base": "2026-12-13T00:46:43Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -18066,8 +18066,8 @@
 {
   "type": "node",
   "id": 659996237,
-  "lat": 35.8167693,
-  "lon": -5.7496780,
+  "lat": 35.8168280,
+  "lon": -5.7493320,
   "tags": {
     "man_made": "lighthouse",
     "name": "Faro du cap Malabata",
@@ -512028,11 +512028,13 @@
   "lat": -5.9348684,
   "lon": 108.3811309,
   "tags": {
+    "description": "White metal framework tower",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "50",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "54",
@@ -512042,7 +512044,7 @@
     "seamark:light:sequence": "0.5+(14.5)",
     "seamark:name": "Pulau Rakit",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -554052,6 +554054,28 @@
     "seamark:name": "No 2",
     "seamark:type": "buoy_lateral",
     "source": "https://navy.mnd.gov.tw/Files/Others/21-41(民).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14484407834,
+  "lat": 21.7794508,
+  "lon": 72.2328171,
+  "tags": {
+    "seamark:landmark:category": "mast",
+    "seamark:landmark:colour": "grey",
+    "seamark:landmark:construction": "metal",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "20",
+    "seamark:light:period": "12",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "F 0456",
+    "seamark:light:sequence": "0.5+(11.5)",
+    "seamark:name": "Ruvapari",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
   }
 },
 {
