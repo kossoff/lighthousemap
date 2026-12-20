@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-17T00:32:49Z",
+    "timestamp_osm_base": "2026-12-20T00:34:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -21767,7 +21767,9 @@
     "seamark:name": "Sugandisey",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 115. 2010-09-09.",
-    "wikidata": "Q17484037"
+    "wikidata": "Q17484037",
+    "wikimedia_commons": "Category:Stykkisholmúr Rear Range Light",
+    "wikipedia": "de:Leuchtturm Súgandisey"
   }
 },
 {
@@ -285058,8 +285060,8 @@
 {
   "type": "node",
   "id": 1547776693,
-  "lat": 60.6418367,
-  "lon": 28.5743000,
+  "lat": 60.6418972,
+  "lon": 28.5744100,
   "tags": {
     "seamark:beacon_special_purpose:category": "leading",
     "seamark:beacon_special_purpose:colour": "white;green;white",
@@ -330429,8 +330431,8 @@
 {
   "type": "node",
   "id": 1578799551,
-  "lat": 41.3474787,
-  "lon": 28.6829348,
+  "lat": 41.3474717,
+  "lon": 28.6829254,
   "tags": {
     "name": "Karaburnu",
     "seamark:light:character": "Fl",
@@ -432171,14 +432173,16 @@
   "lat": 2.0787729,
   "lon": 109.6440246,
   "tags": {
+    "height": "43",
     "man_made": "lighthouse",
-    "name": "Tanjung Dato Lighthouse",
+    "name": "Mercusuar Tanjung Datu",
     "name:en": "Tanjung Dato Lighthouse",
+    "name:id": "Mercusuar Tanjung Datu",
     "name:zh": "丹绒拿督灯塔",
     "name:zh-Hans": "丹绒拿督灯塔",
     "name:zh-Hant": "丹絨拿督燈塔",
     "note": "Seamark for lighthouse has to be a node. Please do not remove this node over the building lighthouse.",
-    "operator": "Marine Department of Sarawak",
+    "operator": "Kementerian Perhubungan Republik Indonesia",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:function": "light_support",
@@ -481896,8 +481900,6 @@
     "seamark:buoy_special_purpose:category": "outfall",
     "seamark:buoy_special_purpose:colour": "yellow",
     "seamark:buoy_special_purpose:shape": "pillar",
-    "seamark:buoy_special_purpose:system": "iala-b",
-    "seamark:buoy_special_purposecolour": "yellow",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "yellow",
     "seamark:light:period": "10",
@@ -493383,7 +493385,7 @@
   "lon": -124.1611308,
   "tags": {
     "name": "Siuslaw River Approach Lighted Whistle Buoy S",
-    "operator": "USCG",
+    "operator": "U.S. Coast Guard",
     "ref": "9435",
     "seamark:buoy_safe_water:colour": "red;white;red;white",
     "seamark:buoy_safe_water:colour_pattern": "vertical",
@@ -554078,6 +554080,55 @@
     "seamark:radar_transponder:group": "G",
     "seamark:radio_station:category": "ais_base",
     "seamark:radio_station:mmsi": "004192219",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14503926976,
+  "lat": 21.1799938,
+  "lon": 72.0606793,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "45",
+    "seamark:light:period": "10",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "F 0442",
+    "seamark:light:sequence": "1+(9)",
+    "seamark:name": "Jhanjhmer",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14504201111,
+  "lat": 21.0403315,
+  "lon": 71.8046635,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "57",
+    "seamark:light:period": "20",
+    "seamark:light:range": "27",
+    "seamark:light:reference": "F 0438",
+    "seamark:light:sequence": "0.3+(3.7),0.3+(15.7)",
+    "seamark:name": "Jegri Island",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004190009",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
   }
