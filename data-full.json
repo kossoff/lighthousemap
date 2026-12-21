@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-20T00:34:04Z",
+    "timestamp_osm_base": "2026-12-21T00:39:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4623,8 +4623,8 @@
 {
   "type": "node",
   "id": 322520617,
-  "lat": 53.3024253,
-  "lon": -6.1270552,
+  "lat": 53.3024125,
+  "lon": -6.1270404,
   "tags": {
     "man_made": "lighthouse",
     "name": "Dun Laoghaire East Lighthouse",
@@ -4956,8 +4956,8 @@
 {
   "type": "node",
   "id": 322520639,
-  "lat": 53.3032483,
-  "lon": -6.1308660,
+  "lat": 53.3032427,
+  "lon": -6.1308673,
   "tags": {
     "man_made": "lighthouse",
     "name": "Dun Laoghaire West Lighthouse",
@@ -356344,6 +356344,7 @@
   "lat": 15.8856349,
   "lon": -78.6423583,
   "tags": {
+    "country": "CO",
     "man_made": "lighthouse",
     "name": "Faro Bajo Nuevo",
     "seamark:light:character": "Fl",
@@ -554129,6 +554130,33 @@
     "seamark:name": "Jegri Island",
     "seamark:radio_station:category": "ais_base",
     "seamark:radio_station:mmsi": "004190009",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14506238826,
+  "lat": 20.9040496,
+  "lon": 71.5263793,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "4",
+    "seamark:light:height": "32",
+    "seamark:light:period": "30",
+    "seamark:light:range": "21",
+    "seamark:light:reference": "F 0436",
+    "seamark:light:sequence": "0.3+(4.7),0.3+(4.7),0.3+(4.7),0.3+(14.7)",
+    "seamark:name": "Savai Bet",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "M",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
   }
